@@ -25,7 +25,7 @@ export const leaders: Leader[] = [
     slug: 'norga-komba',
     name: 'Dr. Norga Komba',
     initials: 'NK',
-    title: 'Founder & Executive Director',
+    title: 'Founder & Chief Executive Officer (CEO)',
     focus: {
       en: ['Strategic Leadership', 'Environmental & Natural Resources Governance', 'Policy & Sustainable Development'],
       sw: ['Uongozi wa Kimkakati', 'Utawala wa Mazingira na Maliasili', 'Sera na Maendeleo Endelevu'],
@@ -40,14 +40,15 @@ export const leaders: Leader[] = [
     slug: 'ian-komba',
     name: 'Eng. Ian Komba',
     initials: 'IK',
-    title: 'Director of Operations & Business Development',
+    title: 'Managing Director',
     focus: {
       en: ['Structural & Civil Engineering', 'Project Delivery', 'Business Development & Strategic Growth'],
       sw: ['Uhandisi wa Miundo na Ujenzi', 'Utekelezaji wa Miradi', 'Uendelezaji wa Biashara na Ukuaji wa Kimkakati'],
     },
+    // Paragraphs are separated by a blank line (\n\n).
     bio: {
-      en: 'Provides leadership in operations, project delivery and business development, bringing technical expertise in structural and civil engineering to support the successful delivery of infrastructure and sustainable development projects.',
-      sw: 'Hutoa uongozi katika uendeshaji, utekelezaji wa miradi na uendelezaji wa biashara, akileta utaalamu wa kiufundi katika uhandisi wa miundo na ujenzi ili kufanikisha utekelezaji wa miradi ya miundombinu na ya maendeleo endelevu.',
+      en: "Eng. Ian Komba is a Tanzania-based Structural and Civil Engineer with over seven years of professional experience in structural design, construction management, and site supervision. He is an Engineer registered with the Engineers Registration Board (ERB) of Tanzania, with a strong background in the design, analysis, and execution of building and civil engineering projects.\n\nHis professional experience encompasses residential, commercial, industrial, and multi-storey developments, as well as specialized civil engineering structures. He has developed expertise in structural analysis, reinforced concrete design, construction supervision, quality control, and project coordination, with a strong commitment to delivering safe, functional, and cost-effective engineering solutions.\n\nIan is proficient in various engineering design and drafting applications, including AutoCAD, ETABS, ProtaStructure, and Tekla Structures. He combines technical knowledge with practical construction experience to bridge the gap between engineering design and on-site implementation.\n\nHe pursued a Master's Degree in Structural Engineering at the University of Dar es Salaam and holds a Bachelor's Degree in Building and Civil Engineering as well as a Diploma in Building Engineering.\n\nDriven by professionalism, innovation, and continuous learning, Ian is committed to contributing to the development of sustainable infrastructure and high-quality built environments in Tanzania and beyond.",
+      sw: "Eng. Ian Komba ni Mhandisi wa Miundo na Ujenzi mwenye makazi yake Tanzania, mwenye uzoefu wa kitaaluma wa zaidi ya miaka saba katika usanifu wa miundo, usimamizi wa ujenzi na usimamizi wa eneo la kazi. Ni mhandisi aliyesajiliwa na Bodi ya Usajili wa Wahandisi (ERB) ya Tanzania, mwenye msingi imara katika usanifu, uchambuzi na utekelezaji wa miradi ya majengo na ya uhandisi wa ujenzi.\n\nUzoefu wake wa kitaaluma unajumuisha miradi ya makazi, biashara, viwanda na majengo ya ghorofa nyingi, pamoja na miundo maalum ya uhandisi wa ujenzi. Amekuza utaalamu katika uchambuzi wa miundo, usanifu wa zege lililoimarishwa kwa chuma, usimamizi wa ujenzi, udhibiti wa ubora na uratibu wa miradi, akiwa na dhamira thabiti ya kutoa suluhisho za kihandisi zilizo salama, zenye manufaa na za gharama nafuu.\n\nIan ana ujuzi katika programu mbalimbali za usanifu na uchoraji wa kihandisi, zikiwemo AutoCAD, ETABS, ProtaStructure na Tekla Structures. Huunganisha maarifa ya kiufundi na uzoefu wa vitendo wa ujenzi ili kuziba pengo kati ya usanifu wa kihandisi na utekelezaji uwandani.\n\nAlisomea Shahada ya Uzamili ya Uhandisi wa Miundo katika Chuo Kikuu cha Dar es Salaam, na ana Shahada ya Kwanza ya Uhandisi wa Majengo na Ujenzi pamoja na Stashahada ya Uhandisi wa Majengo.\n\nAkiongozwa na weledi, ubunifu na kujifunza kila wakati, Ian amejitolea kuchangia maendeleo ya miundombinu endelevu na mazingira ya ujenzi ya ubora wa juu nchini Tanzania na kwingineko.",
     },
     photo: ianKomba,
   },

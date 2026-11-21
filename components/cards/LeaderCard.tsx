@@ -71,7 +71,8 @@ export function LeaderCard({
   heading?: 'h2' | 'h3';
 }) {
   // Phones: a small portrait beside the name, then the text underneath.
-  // Wider screens: the portrait fills the left side of the card.
+  // Wider screens: the portrait at the top of the left side of the card, at one
+  // shape for everyone, so a long bio never stretches or crops the photo.
   return (
     <article
       id={leader.slug}
@@ -80,7 +81,7 @@ export function LeaderCard({
       <Portrait
         leader={leader}
         alt={photoAlt}
-        className="aspect-[4/5] self-start rounded-xl sm:row-span-2 sm:aspect-auto sm:h-full sm:self-stretch sm:rounded-none"
+        className="aspect-[4/5] self-start rounded-xl sm:row-span-2 sm:rounded-none"
         sizes="(min-width: 640px) 208px, 88px"
       />
       <div className="self-center sm:self-auto sm:px-8 sm:pt-8">
@@ -88,8 +89,12 @@ export function LeaderCard({
         <p className="mt-1 text-[0.9375rem] font-semibold leading-snug text-accent sm:text-base">{leader.title}</p>
       </div>
       <div className="col-span-2 mt-4 break-words sm:col-span-1 sm:col-start-2 sm:px-8 sm:pb-8">
-        <p className="text-mist">{leader.bio[locale]}</p>
-        <p className="mt-5 text-sm font-semibold text-snow">{focusLabel}</p>
+        <div className="max-w-3xl space-y-4 text-mist">
+          {leader.bio[locale].split('\n\n').map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
+        </div>
+        <p className="mt-6 text-sm font-semibold text-snow">{focusLabel}</p>
         {/* One per line, so nothing is squeezed or cut on a narrow screen. */}
         <ul className="mt-1 space-y-0.5 text-[0.9375rem] text-mist">
           {leader.focus[locale].map((item) => (

@@ -1,6 +1,7 @@
 import type { StaticImageData } from 'next/image';
 import cranesAndSkyline from '@/public/images/field/cranes-and-skyline.jpg';
 import drawingsReview from '@/public/images/field/drawings-review.jpg';
+import miningPumpBarge from '@/public/images/field/mining-pump-barge.jpg';
 import drawingsReview2 from '@/public/images/field/drawings-review-2.jpg';
 import siteBriefing from '@/public/images/field/site-briefing.jpg';
 import siteMeeting from '@/public/images/field/site-meeting.jpg';
@@ -10,6 +11,7 @@ import teamOnWharf from '@/public/images/field/team-on-wharf.jpg';
 import teamSiteOffice from '@/public/images/field/team-site-office.jpg';
 import teamWharfWide from '@/public/images/field/team-wharf-wide.jpg';
 import cloudForest from '@/public/images/stock/cloud-forest.jpg';
+import constructionSite from '@/public/images/stock/construction-site.jpg';
 import craterGreen from '@/public/images/stock/crater-green.jpg';
 import cropRows from '@/public/images/stock/crop-rows.jpg';
 import darAerial from '@/public/images/stock/dar-aerial.jpg';
@@ -21,7 +23,6 @@ import heroSavanna from '@/public/images/stock/hero-savanna.jpg';
 import kilimanjaro from '@/public/images/stock/kilimanjaro.jpg';
 import mangroveAerial from '@/public/images/stock/mangrove-aerial.jpg';
 import offshorePlatform from '@/public/images/stock/offshore-platform.jpg';
-import openPitMine from '@/public/images/stock/open-pit-mine.jpg';
 import solarFarm from '@/public/images/stock/solar-farm.jpg';
 import plantingSeedling from '@/public/images/stock/planting-seedling.jpg';
 import rainforestMist from '@/public/images/stock/rainforest-mist.jpg';
@@ -43,6 +44,15 @@ export type Photo = {
 };
 
 export const photos = {
+  miningPumpBarge: {
+    src: miningPumpBarge,
+    shape: 'landscape',
+    alt: {
+      en: 'Workers in hard hats around a pump on a floating platform, at the water-filled foot of a quarry wall',
+      sw: 'Wafanyakazi waliovaa kofia ngumu wakiwa karibu na pampu kwenye jukwaa linaloelea, chini ya ukuta wa machimbo uliojaa maji',
+    },
+    position: '50% 55%',
+  },
   teamOnWharf: {
     src: teamOnWharf,
     shape: 'landscape',
@@ -234,13 +244,14 @@ export const stock = {
       sw: 'Mikono ikishindilia udongo kuzunguka mche mdogo wa kijani',
     },
   },
-  openPitMine: {
-    src: openPitMine,
+  constructionSite: {
+    src: constructionSite,
     shape: 'landscape',
     alt: {
-      en: 'Open-pit mine with terraced walls and a pool of water, hills in the distance',
-      sw: 'Mgodi wa wazi wenye kuta za ngazi na dimbwi la maji, vilima vikionekana kwa mbali',
+      en: 'Tower cranes and concrete foundations on a large building site at dusk, with office buildings behind',
+      sw: 'Winchi ndefu na misingi ya zege katika eneo kubwa la ujenzi wakati wa jioni, majengo ya ofisi yakionekana nyuma',
     },
+    position: '38% 50%',
   },
   solarFarm: {
     src: solarFarm,

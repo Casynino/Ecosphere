@@ -87,7 +87,7 @@ export default async function AboutPage({ params }: LocaleParams) {
           <div className="panel rounded-card p-6 sm:p-10">
             <SectionHeading title={t('about.leadershipTitle')} intro={t('about.leadershipIntro')} />
           </div>
-          <ul className="mt-4 grid gap-4 sm:mt-6 sm:gap-6 lg:grid-cols-2 lg:[&>li:last-child:nth-child(odd)]:col-span-2 lg:[&>li:last-child:nth-child(odd)]:w-[calc(50%-0.75rem)] lg:[&>li:last-child:nth-child(odd)]:justify-self-center">
+          <ul className="mt-4 grid gap-4 sm:mt-6 sm:gap-6">
             {leaders.map((leader, index) => (
               <li key={leader.slug} data-reveal style={{ '--reveal-delay': `${(index % 2) * 110}ms` } as CSSProperties}>
                 <LeaderCard

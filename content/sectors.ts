@@ -1,4 +1,4 @@
-import { stock, type Photo } from './media';
+import { photos, stock, type Photo } from './media';
 import type { Localized, SectorSlug } from './types';
 
 export type Sector = {
@@ -14,7 +14,7 @@ export type Sector = {
 export const sectors: Sector[] = [
   {
     slug: 'mining',
-    image: stock.openPitMine,
+    image: photos.miningPumpBarge,
     name: { en: 'Mining', sw: 'Madini' },
     short: {
       en: 'Managing land, waste and water impacts from exploration to closure.',
@@ -49,6 +49,19 @@ export const sectors: Sector[] = [
     challenge: {
       en: 'Energy is at the centre of the move to a low-carbon economy. Shifting from fossil fuels to solar, wind, hydropower and other clean sources cuts emissions, but power plants, transmission lines and storage can still affect land, water, wildlife and nearby communities. Careful planning, impact assessment and monitoring help keep the energy transition clean and fair.',
       sw: 'Nishati ni kiini cha mpito kuelekea uchumi wenye uzalishaji mdogo wa kaboni. Kuhama kutoka nishati ya mafuta kwenda nishati ya jua, upepo, maji na vyanzo vingine safi hupunguza uzalishaji wa gesijoto, lakini mitambo ya umeme, njia za kusafirisha umeme na hifadhi ya nishati bado vinaweza kuathiri ardhi, maji, wanyamapori na jamii jirani. Mipango makini, tathmini ya athari kwa mazingira na ufuatiliaji husaidia mpito wa nishati kuwa safi na wa haki.',
+    },
+  },
+  {
+    slug: 'construction',
+    image: stock.constructionSite,
+    name: { en: 'Construction', sw: 'Ujenzi' },
+    short: {
+      en: 'Controlling dust, noise, waste and runoff on building and infrastructure sites.',
+      sw: 'Kudhibiti vumbi, kelele, taka na maji yanayotiririka katika maeneo ya ujenzi.',
+    },
+    challenge: {
+      en: 'Building and infrastructure projects clear land, move large volumes of earth and materials, and produce dust, noise, construction waste and runoff that can reach nearby homes, rivers and drains. Careful planning, environmental assessment and site monitoring keep projects on schedule while protecting the land, water and communities around them.',
+      sw: 'Miradi ya ujenzi na ya miundombinu husafisha ardhi, huhamisha kiasi kikubwa cha udongo na vifaa, na huzalisha vumbi, kelele, taka za ujenzi na maji yanayotiririka ambayo yanaweza kufika kwenye makazi, mito na mifereji ya karibu. Upangaji makini, tathmini ya mazingira na ufuatiliaji wa eneo la kazi husaidia miradi kwenda kwa ratiba huku ikilinda ardhi, maji na jamii zinazozunguka.',
     },
   },
   {
