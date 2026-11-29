@@ -68,15 +68,17 @@ export async function Footer() {
         {/* Extra room at the foot on phones, so the floating WhatsApp button never covers the credit. */}
         <div className="mx-auto flex max-w-7xl flex-col items-start gap-1 px-5 pb-24 pt-5 text-sm text-white/70 sm:flex-row sm:items-center sm:justify-between sm:gap-6 sm:px-8 sm:py-4 sm:pr-24">
           <p>{t('footer.rights', { year: new Date().getFullYear() })}</p>
+          {/* Same styling as the credit on ZELab: quiet words, a brighter name and a small arrow. */}
           <a
             href={site.credit.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="group inline-flex min-h-11 shrink-0 items-center gap-1 font-semibold text-white/85 transition-colors hover:text-accent"
+            className="group inline-flex min-h-11 shrink-0 items-center gap-1 text-white/60 transition-colors hover:text-white"
           >
-            {site.credit.label}
+            {site.credit.prefix}{' '}
+            <span className="font-semibold text-white/90 transition-colors group-hover:text-accent">{site.credit.name}</span>
             <ArrowUpRight
-              className="h-4 w-4 text-accent transition-transform duration-300 ease-glide group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+              className="h-3.5 w-3.5 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
               aria-hidden="true"
             />
           </a>
