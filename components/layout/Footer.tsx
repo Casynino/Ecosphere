@@ -1,4 +1,4 @@
-import { Mail, MapPin, Phone } from 'lucide-react';
+import { ArrowUpRight, Mail, MapPin, Phone } from 'lucide-react';
 import Image from 'next/image';
 import { getTranslations } from 'next-intl/server';
 import { navItems, site, whatsappLink } from '@/content/site';
@@ -65,9 +65,22 @@ export async function Footer() {
       </div>
 
       <div className="relative border-t border-white/10">
-        <p className="mx-auto max-w-7xl px-5 py-6 text-sm text-white/70 sm:px-8">
-          {t('footer.rights', { year: new Date().getFullYear() })}
-        </p>
+        {/* Extra room at the foot on phones, so the floating WhatsApp button never covers the credit. */}
+        <div className="mx-auto flex max-w-7xl flex-col items-start gap-1 px-5 pb-24 pt-5 text-sm text-white/70 sm:flex-row sm:items-center sm:justify-between sm:gap-6 sm:px-8 sm:py-4 sm:pr-24">
+          <p>{t('footer.rights', { year: new Date().getFullYear() })}</p>
+          <a
+            href={site.credit.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group inline-flex min-h-11 shrink-0 items-center gap-1 font-semibold text-white/85 transition-colors hover:text-accent"
+          >
+            {site.credit.label}
+            <ArrowUpRight
+              className="h-4 w-4 text-accent transition-transform duration-300 ease-glide group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+              aria-hidden="true"
+            />
+          </a>
+        </div>
       </div>
     </footer>
   );

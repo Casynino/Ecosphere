@@ -23,6 +23,8 @@ export const site = {
     'https://www.google.com/maps?q=Plot+1040,+Haile+Selassie+Road,+Masaki,+Dar+es+Salaam,+Tanzania&z=15&output=embed',
   mapLinkUrl:
     'https://www.google.com/maps/search/?api=1&query=Plot+1040%2C+Haile+Selassie+Road%2C+Masaki%2C+Dar+es+Salaam',
+  /** The site builder's credit at the bottom of the footer. Opens the portfolio in a new tab. */
+  credit: { label: 'by Nino', url: 'https://www.casynino.com' },
 } as const;
 
 /** WhatsApp chat link that opens with a greeting already typed in (messages: common.whatsappGreeting). */
