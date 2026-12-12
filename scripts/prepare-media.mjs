@@ -54,7 +54,7 @@ const newsCrops = [['44d5059f-f88c-4f5e-8cc8-19ddcefedddc.JPG', 700, 620, 1220, 
 const certificates = [['New Doc 10-11-2025 07.40.pdf', 'violet-mushi-certificate.jpg']];
 
 // Portraits cut out of a wider photo: [source file, left, top, width, height, output name].
-const portraitCrops = [['44d5059f-f88c-4f5e-8cc8-19ddcefedddc.JPG', 930, 760, 900, 1125, 'violet-mushi.jpg']];
+const portraitCrops = [['violet-mushi-studio.jpg', 185, 40, 1100, 1375, 'violet-mushi.jpg']];
 
 // [source file, start (s), length (s), output name]
 const clips = [
