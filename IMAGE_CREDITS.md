@@ -10,6 +10,10 @@
 ## Mining sector photo
 `public/images/field/mining-pump-barge.jpg`: supplied by the client (November 2026), used for the Mining sector.
 
+## Construction site photos
+`public/images/field/site-*.jpg`: supplied by the client's engineer (December 2026), used for the Construction sector
+and the site gallery on the Projects page.
+
 ## Link-share picture
 `public/images/stock/hero-savanna.jpg` (used only in the link-share picture, `public/brand/og.jpg`) is the first
 frame of "View of a Volcano Surrounded with Clouds" by Mikhail Nilov on Pexels,
@@ -38,7 +42,6 @@ The landscape behind the pages is not a photograph: it is drawn in code (`compon
 | hands-soil.jpg | https://unsplash.com/photos/bYZn_C-RswQ | @greenforce_staffing |
 | offshore-platform.jpg | https://unsplash.com/photos/guADzpF9pDI | @zacharytheodore |
 | solar-farm.jpg | https://unsplash.com/photos/513dBrMJ_5w | @publicpowerorg |
-| construction-site.jpg | https://unsplash.com/photos/g9A2llpDObU | @reganography |
 | crop-rows.jpg | https://unsplash.com/photos/xZqfw-VXnYE | @divaris |
 | dar-brt.jpg | https://unsplash.com/photos/rxsICm9TK6s | @nichiyoshi |
 | dar-aerial.jpg | https://unsplash.com/photos/lZLgqIiFHSw | @_phyllo |

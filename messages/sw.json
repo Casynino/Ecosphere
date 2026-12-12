@@ -156,7 +156,9 @@
     "caseStudiesTitle": "Mifano ya miradi",
     "caseStudiesIntro": "Baadhi ya miradi ya Ecosphere Solutions.",
     "sectorLabel": "Sekta",
-    "locationLabel": "Mahali"
+    "locationLabel": "Mahali",
+    "siteTitle": "Kutoka eneo la ujenzi",
+    "siteIntro": "Uchimbaji na kazi za udongo, picha zilizopigwa katika eneo la kazi."
   },
   "leadership": {
     "metaTitle": "Uongozi",

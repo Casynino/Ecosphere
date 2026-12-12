@@ -95,6 +95,15 @@ for (const [source, left, top, width, height, output] of portraitCrops) {
     .toFile(path.join('public/images/leadership', output));
 }
 
+// Construction site photos from the client's engineer: web files are site-<name>.jpg in public/images/field.
+for (const name of ['excavator-truck', 'rock-breaker', 'rock-pile', 'earthworks', 'dusk', 'survey']) {
+  await sharp(path.join(NEW_SOURCE, `eng-site-${name}.jpg`))
+    .rotate()
+    .resize({ width: 1600, height: 1600, fit: 'inside', withoutEnlargement: true })
+    .jpeg({ quality: 82, mozjpeg: true })
+    .toFile(path.join('public/images/field', `site-${name}.jpg`));
+}
+
 mkdirSync('public/images/news', { recursive: true });
 
 for (const [source, output] of Object.entries(newsPhotos)) {

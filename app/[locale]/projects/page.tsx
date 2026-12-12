@@ -9,7 +9,7 @@ import { Container } from '@/components/ui/Container';
 import { LazyVideo } from '@/components/ui/LazyVideo';
 import { ImagePlaceholder, PlaceholderBadge } from '@/components/ui/Placeholder';
 import { SectionHeading } from '@/components/ui/SectionHeading';
-import { fieldGallery, fieldVideos, photos } from '@/content/media';
+import { fieldGallery, fieldVideos, photos, siteGallery } from '@/content/media';
 import { projects } from '@/content/projects';
 import { getPageLocale, type LocaleParams } from '@/lib/locale';
 import { pageMetadata } from '@/lib/seo';
@@ -51,6 +51,30 @@ export default async function ProjectsPage({ params }: LocaleParams) {
                     placeholder="blur"
                     className="object-cover"
                     style={{ objectPosition: photo.position }}
+                  />
+                </li>
+              ))}
+            </ul>
+          </div>
+        </Container>
+      </section>
+
+      {/* Construction site photos: the same equal tiles, at the shape the pictures were taken */}
+      <section className="pb-12 lg:pb-20">
+        <Container>
+          <div className="panel rounded-card p-5 sm:p-10">
+            <SectionHeading title={t('projects.siteTitle')} intro={t('projects.siteIntro')} />
+            <ul className="mt-6 grid grid-cols-2 gap-3 sm:mt-10 sm:gap-4 lg:grid-cols-3">
+              {siteGallery.map((photo) => (
+                <li key={photo.src.src} data-reveal className="relative aspect-[4/3] overflow-hidden rounded-xl">
+                  <Image
+                    src={photo.src}
+                    alt={photo.alt[locale]}
+                    fill
+                    sizes="(min-width: 1024px) 370px, 46vw"
+                    quality={60}
+                    placeholder="blur"
+                    className="object-cover"
                   />
                 </li>
               ))}

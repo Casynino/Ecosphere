@@ -5,13 +5,18 @@ import miningPumpBarge from '@/public/images/field/mining-pump-barge.jpg';
 import drawingsReview2 from '@/public/images/field/drawings-review-2.jpg';
 import siteBriefing from '@/public/images/field/site-briefing.jpg';
 import siteMeeting from '@/public/images/field/site-meeting.jpg';
+import siteExcavatorTruck from '@/public/images/field/site-excavator-truck.jpg';
+import siteRockBreaker from '@/public/images/field/site-rock-breaker.jpg';
+import siteRockPile from '@/public/images/field/site-rock-pile.jpg';
+import siteEarthworks from '@/public/images/field/site-earthworks.jpg';
+import siteDusk from '@/public/images/field/site-dusk.jpg';
+import siteSurvey from '@/public/images/field/site-survey.jpg';
 import siteWalk from '@/public/images/field/site-walk.jpg';
 import teamAtHarbour from '@/public/images/field/team-at-harbour.jpg';
 import teamOnWharf from '@/public/images/field/team-on-wharf.jpg';
 import teamSiteOffice from '@/public/images/field/team-site-office.jpg';
 import teamWharfWide from '@/public/images/field/team-wharf-wide.jpg';
 import cloudForest from '@/public/images/stock/cloud-forest.jpg';
-import constructionSite from '@/public/images/stock/construction-site.jpg';
 import craterGreen from '@/public/images/stock/crater-green.jpg';
 import cropRows from '@/public/images/stock/crop-rows.jpg';
 import darAerial from '@/public/images/stock/dar-aerial.jpg';
@@ -44,6 +49,55 @@ export type Photo = {
 };
 
 export const photos = {
+  siteExcavatorTruck: {
+    src: siteExcavatorTruck,
+    shape: 'landscape',
+    alt: {
+      en: 'Excavator loading a dump truck inside a deep excavation, with buildings beyond the site fence',
+      sw: 'Eskaveta ikipakia lori la tipa ndani ya shimo refu la uchimbaji, majengo yakionekana nje ya uzio wa eneo la kazi',
+    },
+    position: '55% 65%',
+  },
+  siteRockBreaker: {
+    src: siteRockBreaker,
+    shape: 'landscape',
+    alt: {
+      en: 'Excavator with a rock breaker cutting into the wall of an excavation',
+      sw: 'Eskaveta yenye nyundo ya kuvunja miamba ikivunja ukuta wa shimo la uchimbaji',
+    },
+  },
+  siteRockPile: {
+    src: siteRockPile,
+    shape: 'landscape',
+    alt: {
+      en: 'Excavator beside a pile of broken rock on the floor of an excavation',
+      sw: 'Eskaveta pembeni ya rundo la mawe yaliyovunjwa kwenye sakafu ya uchimbaji',
+    },
+  },
+  siteEarthworks: {
+    src: siteEarthworks,
+    shape: 'landscape',
+    alt: {
+      en: 'Excavator digging red soil on a fenced building plot',
+      sw: 'Eskaveta ikichimba udongo mwekundu katika kiwanja cha ujenzi chenye uzio',
+    },
+  },
+  siteDusk: {
+    src: siteDusk,
+    shape: 'landscape',
+    alt: {
+      en: 'Wide view of an excavation in the evening, with an excavator on the upper level',
+      sw: 'Mwonekano mpana wa uchimbaji wakati wa jioni, eskaveta ikiwa kwenye ngazi ya juu',
+    },
+  },
+  siteSurvey: {
+    src: siteSurvey,
+    shape: 'landscape',
+    alt: {
+      en: 'Excavator working while site staff in safety vests stand nearby',
+      sw: 'Eskaveta ikifanya kazi huku wafanyakazi waliovaa vizibao vya usalama wakiwa karibu',
+    },
+  },
   miningPumpBarge: {
     src: miningPumpBarge,
     shape: 'landscape',
@@ -244,15 +298,6 @@ export const stock = {
       sw: 'Mikono ikishindilia udongo kuzunguka mche mdogo wa kijani',
     },
   },
-  constructionSite: {
-    src: constructionSite,
-    shape: 'landscape',
-    alt: {
-      en: 'Tower cranes and concrete foundations on a large building site at dusk, with office buildings behind',
-      sw: 'Winchi ndefu na misingi ya zege katika eneo kubwa la ujenzi wakati wa jioni, majengo ya ofisi yakionekana nyuma',
-    },
-    position: '38% 50%',
-  },
   solarFarm: {
     src: solarFarm,
     shape: 'landscape',
@@ -294,6 +339,16 @@ export const stock = {
     },
   },
 } satisfies Record<string, Photo>;
+
+/** "From the construction site" on the Projects page, in display order. */
+export const siteGallery: Photo[] = [
+  photos.siteExcavatorTruck,
+  photos.siteRockBreaker,
+  photos.siteRockPile,
+  photos.siteEarthworks,
+  photos.siteDusk,
+  photos.siteSurvey,
+];
 
 /** Photo gallery on the Projects page, in display order. */
 export const fieldGallery: Photo[] = [

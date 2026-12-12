@@ -53,7 +53,7 @@ export const sectors: Sector[] = [
   },
   {
     slug: 'construction',
-    image: stock.constructionSite,
+    image: photos.siteExcavatorTruck,
     name: { en: 'Construction', sw: 'Ujenzi' },
     short: {
       en: 'Controlling dust, noise, waste and runoff on building and infrastructure sites.',
